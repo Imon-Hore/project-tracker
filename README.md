@@ -3,6 +3,7 @@
 A lightweight, real-time task tracking system built for transparent progress reporting between a project doer and their supervisor.
 
 ---
+<img width="935" height="410" alt="screenshot" src="https://github.com/user-attachments/assets/fa47f1be-e71e-45c4-bc35-51e58ac1a63f" />
 
 ## Why I Built This
 
